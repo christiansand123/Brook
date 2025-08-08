@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Brooklyn — The Official Page</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💙</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <h1>Brooklyn</h1>
+        <p class="tagline">Perfect to me. Loved by Christian. 💙</p>
+        <p class="lead">A small corner of the internet dedicated to Brooklyn — kind, beautiful, and everything that makes life better.</p>
+        <div class="cta-row">
+          <button class="btn" id="open-letter">Open Love Letter</button>
+          <a class="btn ghost" href="#gallery">See Photos</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-hidden="true">
+        <div class="avatar-placeholder">
+          <img src="photo1.jpeg" alt="Brooklyn avatar" class="avatar-img">
+        </div>
+        <div class="hero-info">
+          <h3>Brooklyn</h3>
+          <p> Beautiful • Blonde • ~172 cm • Lives in the USA</p>
+        </div>
+      </div>
+    </div>
+    <div class="wave" aria-hidden="true"></div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="card">
+      <h2>About Brooklyn</h2>
+      <p class="big">Brooklyn is not just beautiful — she’s everything. She's naturally gorgeous, so caring, and she shows up in ways that make life feel safe and bright.</p>
+      <div class="split">
+        <div>
+          <h3>Why she's perfect</h3>
+          <ul class="reasons">
+            <li>She has such a good personality — sweet, caring, thoughtful.</li>
+            <li>She matches my energy and makes silence feel comfortable.</li>
+            <li>She loves calling and actually makes time to talk.</li>
+            <li>Her laugh, her eyes, her smile — everything is perfect.</li>
+            <li>She cares about my feelings and always makes time for me.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Little things that matter</h3>
+          <ul class="facts">
+            <li>Favorite colors: <strong>navy blue</strong> &amp; <strong>red</strong></li>
+            <li>Loves dogs — Tater (blind) &amp; Eddie.</li>
+            <li>Has a sister (25). Mom: Kimberley. Dad: Matt.</li>
+            <li>Born in <strong>2011</strong>. Blonde hair, heterochromia eyes</li>
+            <li>Lives in the USA — I live in Denmark. Long-distance love ♥️</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card testimonials">
+      <h2>Love Notes</h2>
+      <div class="note-grid">
+        <blockquote>
+          “I love Brooklyn so much — she’s the best person I have ever met.”
+          <footer>— Christian</footer>
+        </blockquote>
+        <blockquote>
+          “She makes me feel seen. I’d do anything for her. She deserves the best.”
+          <footer>— Christian</footer>
+        </blockquote>
+        <blockquote>
+          “When I’m not texting or calling her I genuinely miss her so bad. She is my only real friend.”
+          <footer>— Christian</footer>
+        </blockquote>
+      </div>
+      <p class="muted">Every convo with her lifts my mood — she really is everything.</p>
+    </section>
+
+    <section id="gallery" class="card gallery">
+      <h2>Photo Gallery</h2>
+      <p class="muted">wow look at this amazing girl</p>
+      <div class="photos">
+        <div class="photo"><img src="photo1.jpeg" alt="Brooklyn photo 1"></div>
+        <div class="photo"><img src="photo2.jpeg" alt="Brooklyn photo 2"></div>
+        <div class="photo"><img src="photo3.jpeg" alt="Brooklyn photo 3"></div>
+      </div>
+    </section>
+
+    <section class="card future">
+      <h2>Dreams &amp; The Future</h2>
+      <p>I want a life with her — even with school and volleyball, we’ll get through it. I pray she never leaves me because she’s the reason I smile.</p>
+      <div class="stat-row">
+        <div class="stat"><strong>Relationship</strong><span>Committed</span></div>
+        <div class="stat"><strong>Trust</strong><span>Complete</span></div>
+        <div class="stat"><strong>Energy</strong><span>Matched</span></div>
+      </div>
+  
+  </main>
+
+  <footer class="site-footer">
+    <p>Made with ♥ by Christian — For Brooklyn.</p> </footer>
+
+<br>
+  <!-- Modal + confetti canvas -->
+  <canvas id="confetti-canvas" class="confetti-canvas" aria-hidden="true"></canvas>
+  <div id="letter-modal" class="modal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="close" id="close-letter" aria-label="Close">&times;</button>
+      <h2>Brooklyn — A Letter</h2>
+      <p>Brooklyn,</p>
+      <p>I love you so much. You're the best person I have ever met. Your personality, your laugh, your eyes — everything about you makes me feel safe and happy. You mean the world to me and I want a future where we’re both happy. I’ll always want what’s best for you. i love you sooo much</p>
+      <p>Yours,</p>
+      <p><strong>Christian 💙</strong></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
